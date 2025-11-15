@@ -1,0 +1,80 @@
+.first-row{
+    min-height: 50vh;
+}
+.first-col{
+    min-height: 40vh;
+}
+.first-image{
+    height: 55vh;
+    width: 99%;
+    object-fit: cover;
+}
+.third-paragraph{
+    font-size: 0.7rem;
+}
+
+/* SECOND ROW */
+.second-row, .third-row{
+    min-height: 30vh;
+    margin-top: 7vh;
+}
+.general-font-size{
+    font-size: 0.9rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px){
+    .login-button, .sign-up-button{
+        margin-top: 20px;
+    }
+
+    .second-row{
+        margin-top: -7vh;
+    }
+    .height-resizing{
+        height: auto;
+        margin-top: -20vh;
+    }
+    .third-row{
+        margin-top: 10vh;
+    }
+
+    .small-screen-resizing{
+        height: 30vh;
+        width: 100%;
+        margin-bottom: 5vh;
+    }
+    
+}
